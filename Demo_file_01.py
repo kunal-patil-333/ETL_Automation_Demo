@@ -1,1 +1,2 @@
-Print("Hello Kunal This is my first git repo")
+print("Hello Kunal This is my first git repo")
+Print("hello")
